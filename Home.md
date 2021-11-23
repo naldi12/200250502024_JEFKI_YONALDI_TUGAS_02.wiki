@@ -1,0 +1,1 @@
+Welcome to the 200250502024_JEFKI_YONALDI_TUGAS_02 wiki!
